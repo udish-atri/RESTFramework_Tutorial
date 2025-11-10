@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "rest_framework",
     "restframework_tutorial.quickstart",
+    "restframework_tutorial.snippets",
 ]
 
 REST_FRAMEWORK = {
